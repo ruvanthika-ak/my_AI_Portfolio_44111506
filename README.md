@@ -18,11 +18,11 @@ Streamlit Application Development
 
 Portfolio Contents
 
-Prompt Templates
-AI Coding
-Productivity Samples
-Individual AI Mini-Project
-Reflection
+- [Prompt Templates](1-Prompt-template/)
+- [AI Coding](2-ai-coding/)
+- [Productivity Samples](3-productivity/)
+- [Individual AI Mini-Project](4-ai-mini-project/)
+- [Reflection](5-reflection.md)
 
 Individual AI Mini-Project
 
